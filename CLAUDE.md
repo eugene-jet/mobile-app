@@ -17,6 +17,7 @@ concept and the design system output:
 | `tokens.json` | 334 design tokens exported from Figma, W3C Design Tokens (DTCG) draft format |
 | `docs/index.html` | Full static styleboard rendered from the token values; published via GitHub Pages. Hand-authored, so update it when the tokens it mirrors change. |
 | `docs/hero.html` | Compact hero banner; screenshotted into the README as `docs/hero.png`. Hand-authored — keep it in step with the tokens too. |
+| `docs/claude/status.md` | Where the project stands and its next steps; update it in the same pull request as the step it records |
 
 MVP scope, per `idea.md`: catalogue + my collection + wishlist. Trading,
 selling and community features are explicitly out of scope for the first stage.
